@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1, viewport-fit=cover">
+<title>Latihan Soal · Pendidikan Pancasila</title>
+<meta name="theme-color" content="#0E1014">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="app">
+
+  <header class="hero">
+    <span class="eyebrow"><span class="dot"></span>Modul Pendidikan Pancasila</span>
+    <h1>Latihan Soal <span class="accent-text">Pancasila</span></h1>
+    <p>Kumpulan soal pilihan ganda dari setiap Kegiatan Belajar, lengkap dengan kunci jawaban. Ketuk nomor soal untuk membuka, lalu gunakan tombol selanjutnya / sebelumnya untuk berpindah.</p>
+    <div class="hero-stats">
+      <div class="stat-pill"><span class="num" id="total-q">0</span><span class="label">soal</span></div>
+      <div class="stat-pill"><span class="num" id="total-set">0</span><span class="label">test formatif</span></div>
+      <div class="stat-pill"><span class="num" id="total-kb">0</span><span class="label">kegiatan belajar</span></div>
+    </div>
+  </header>
+
+  <div class="progress-banner" id="progress-banner">
+    <div class="ring">
+      <svg width="44" height="44" viewBox="0 0 44 44">
+        <circle class="ring-track" cx="22" cy="22" r="18" fill="none" stroke-width="4"></circle>
+        <circle class="ring-fill" id="ring-fill" cx="22" cy="22" r="18" fill="none" stroke-width="4" stroke-linecap="round"></circle>
+      </svg>
+      <span class="ring-text" id="ring-text">0%</span>
+    </div>
+    <div class="info">
+      <div class="title" id="progress-title">0 soal sudah dibuka</div>
+      <div class="sub" id="progress-sub">Mulai latihanmu</div>
+    </div>
+    <button class="reset-btn" id="btn-reset" type="button">Reset progres</button>
+  </div>
+
+  <main id="kb-list"></main>
+
+  <footer class="footer">
+    <p>Dibuat dari modul LATSOL Pendidikan Pancasila — gunakan sebagai bahan latihan mandiri.</p>
+  </footer>
+
+</div>
+
+<!-- Modal -->
+<div class="modal-overlay" id="modal-overlay">
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-q-text">
+    <div class="modal-head">
+      <div class="badge-num" id="badge-num">1</div>
+      <div class="head-text">
+        <div class="head-kb" id="head-kb">Kegiatan Belajar 1</div>
+        <div class="head-set" id="head-set">Test Formatif 1</div>
+      </div>
+      <span class="modal-progress" id="modal-progress">1 / 100</span>
+      <button class="modal-close" id="btn-close" type="button" aria-label="Tutup">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"></path></svg>
+      </button>
+    </div>
+
+    <div class="modal-body" id="modal-body"></div>
+
+    <div class="modal-foot">
+      <button class="nav-btn" id="btn-prev" type="button">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"></path></svg>
+        Sebelumnya
+      </button>
+      <button class="nav-btn primary" id="btn-next" type="button">
+        Selanjutnya
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"></path></svg>
+      </button>
+    </div>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
